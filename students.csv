@@ -1,0 +1,11 @@
+email_address,first_name,last_name,course_id,grade,marks
+sam@sjsu.edu,Sam,Carpenter,DATA200,A,96
+alice.johnson@sjsu.edu,Alice,Johnson,DATA200,B,87
+bob.smith@sjsu.edu,Bob,Smith,DATA200,A,92
+charlie.brown@sjsu.edu,Charlie,Brown,DATA201,B,85
+diana.prince@sjsu.edu,Diana,Prince,DATA201,A,94
+ethan.hunt@sjsu.edu,Ethan,Hunt,DATA202,C,78
+fiona.gallagher@sjsu.edu,Fiona,Gallagher,DATA202,A,91
+george.washington@sjsu.edu,George,Washington,CS101,B,83
+hannah.montana@sjsu.edu,Hannah,Montana,CS101,A,95
+ivan.drago@sjsu.edu,Ivan,Drago,DATA200,C,79
